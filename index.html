@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Snake Game</title>
+  </head>
+  <body>
+    <!-- Score Container -->
+    <div class="scoreContainer">
+      <p><i id="Score">Score : 0</i></p>
+      <p><i id="HighScore">High Score : 0</i></p>
+    </div>
+
+    <!-- Level Container -->
+    <div class="level">
+      Level
+      <div class="levelContainer hide">
+        <input type="range" min="5" max="20" value="7" class="levelRange" />
+        <p class="levelinfo">7</p>
+      </div>
+    </div>
+    <!-- Snake Container -->
+    <div class="container"></div>
+
+    <!-- Controls Container -->
+    <div class="controler">
+      <button class="btn" id="up">Up</button>
+      <div class="leftRight">
+        <button class="btn" id="left">Left</button>
+        <button class="btn" id="right">Right</button>
+      </div>
+      <button class="btn" id="down">Down</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
